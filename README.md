@@ -11,7 +11,7 @@
 
 ## About.     
 
-- Currently building: [Campor](https://www.campor.live/)
+- Currently building: [Fusion](https://www.getfusion.app/)
 - Learning: **Agentic engineering**, **AI agent orchestration**, **problem solving**
 - Open to collaborating on: **ambitious project ideas**
 - Contributing to Open Source 
