@@ -29,7 +29,7 @@
 |---|-----------|-------|
 | 8 | **Build with Alatpay Hackathon** (Aug '26) | 🥇 1st Place |
 | 7 | **Cafe Cursor Hackathon** (Apr '26) | 🥇 1st Place |
-| 6 | **Interswitch x Enyata Buildathon** (Apr '18) | 🥈 2nd Place |
+| 6 | **Interswitch x Enyata Buildathon** (Mar '18) | 🥈 2nd Place |
 | 5 | **RUNACOSS Web Design Contest** (Apr '11) | 🥇 1st Place |
 | 4 | **DATICAN AI in Medicine Competition** (Jun 2025) | 🥈 2nd Place |
 | 3 | **Code Wars** — Olubless x Batman (Apr 2025) | 🥇 1st Place |
