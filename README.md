@@ -21,7 +21,6 @@
 ## Links
 
 - **Portfolio**: [fadex-portfolio.vercel.app](https://fadex-portfolio.vercel.app/)
-- **Resume**: [Google Drive link](https://drive.google.com/file/d/1CmliMNYLp6bxImyd5eOg4O7S3xUzk6NE/view?usp=sharing)
 - **Email**: `adexxing021@gmail.com`
 
 ## 🏆 8x Hackathon Wins
