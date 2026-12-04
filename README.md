@@ -55,5 +55,5 @@
 ![GitHub Contribution Graph](https://ghchart.rshah.org/fadexadex)
 
 <p align="left">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=fadexadex&" alt="GitHub streak stats" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=dexianx&" alt="GitHub streak stats" />
 </p>
